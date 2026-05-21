@@ -253,8 +253,8 @@ axis image;
 title('Coarse 2D CC Map');
 colormap("hot")
 
-DataStruct.p = p;
-DataStruct.S = S;
+DataStruct(n).p = p;
+DataStruct(n).S = S;
 
 save(fullfile(cd,'DataStruct.mat'),'DataStruct')
 
